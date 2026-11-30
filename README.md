@@ -12,13 +12,13 @@ Gõ tiếng Việt → bấm Enter → app dịch rồi gửi. Tin khách gửi 
 
 ## Có gì mới
 
-**Bản 0.9.45 – 23/11/2026** (các thay đổi trong 3 tuần gần đây)
-- 📧 **Kết nối thẳng hộp thư Outlook / Gmail:** mở thư là có bản dịch cả thư; chuỗi thư nhiều người được tách từng thư, ghi rõ ai gửi; gợi ý trả lời đúng người và **lưu nháp** (không tự gửi).
-- 🔑 **Đăng nhập bằng tài khoản ChatGPT** (gói Go/Plus/Pro) thay cho key AI; báo cáo **chi phí AI theo tháng** bằng USD và VNĐ.
-- 🏦 Mở app ngân hàng / ví (Vietcombank, BIDV, MoMo…) → khung dịch **tự tạm tắt** để app ngân hàng không chặn, có nút bật lại nhanh.
-- 📷 Dịch **nhiều ảnh một lần** (email, tài liệu dài) rồi gợi ý trả lời đủ ý; 🎤 nói để viết tin nhắn.
-- ⌨️ Gõ phím mượt hơn: chữ to nổi lên khi ấn, rung 3 mức, bàn phím chia đôi trên Galaxy Fold; bản dịch hiện chữ dần khi AI đang viết.
-- ⚡ Dịch bằng Gemini nhanh hơn; thư dài và thư có trả lời mới được dịch đầy đủ, ổn định hơn.
+**Bản 0.9.58 – 30/11/2026** (các thay đổi trong 3 tuần gần đây)
+- 🀄 Tin tiếng Trung hiện thêm **chữ Hán + pinyin** ngay dưới bản dịch (cả câu gợi ý trả lời) – vừa đọc vừa học, không tốn tiền AI. Có nút ẩn/hiện.
+- 🔎 **Kiểm tra bản dịch:** dịch xong, app báo ✅ Đúng ý / ⚠️ Dịch lệch ý / ⚠️ Lạc đề / 💬 Chưa trả lời câu khách hỏi. Nút ↶Gốc ⇄ ↷Bản dịch để đổi qua lại không cần dịch lại.
+- 💬 Dịch tin chat **tự nhiên như người bản xứ nhắn tin**, hiểu cả cuộc chat đang mở nên trả lời đúng câu khách hỏi; bảng dịch hiện cả tin của bạn lẫn tin khách theo đúng thứ tự.
+- ⚡ Dịch **nhanh và đều hơn**, tin mới nhất được dịch trước. Gói ChatGPT hết lượt → tự chuyển sang key AI đã dán, hết đợt tự quay lại; AI đang dùng bị hãng ngừng → tự dùng tạm AI khác, không bị lỗi.
+- 🔍 Bấm Enter ở ô tìm kiếm Chrome / Google → vào web ngay, không bị tự dịch.
+- 📧 Kết nối thẳng hộp thư **Outlook / Gmail** (dịch cả thư, gợi ý trả lời, lưu nháp – không tự gửi); **đăng nhập bằng tài khoản ChatGPT**; khung dịch **tự tạm tắt** khi mở app ngân hàng / ví.
 
 ## Vì sao làm app này
 
@@ -33,11 +33,14 @@ Người làm xuất khẩu, bán hàng, tìm nhà cung cấp phải chat cả n
 - App không cho đọc chữ (WeChat, thân thư Outlook): AI **đọc ảnh màn hình** để dịch.
 - Email dài: dịch toàn bộ thư, chia đoạn dịch song song cho nhanh.
 - **📧 Kết nối hộp thư Outlook / Gmail:** mở thư là dịch đủ cả thư, tách từng người trong chuỗi thư, gợi ý trả lời và lưu nháp đúng thư (không bao giờ tự gửi).
+- **🀄 Pinyin cho tin tiếng Trung:** hiện chữ Hán gốc + pinyin có dấu thanh ngay dưới bản dịch, vừa đọc vừa học.
+- Bảng dịch hiện cả **tin của bạn lẫn tin khách** theo thứ tự, nhìn là biết hỏi gì, đáp gì.
 - **💬 Trả lời:** AI gợi ý 3 câu trả lời theo đúng ngôn ngữ của khách, kèm nghĩa tiếng Việt và **🧭 nhận diện tình huống** (đòi giảm giá, khiếu nại, giục hàng…) cùng lời khuyên trước khi trả lời.
 
 ### ⌨️ Bàn phím tiếng Việt thông minh
 - **Tự dịch:** gõ tiếng Việt, bấm Enter một lần là dịch và gửi. Mỗi app chat nhớ ngôn ngữ riêng, ví dụ WeChat → 中文, WhatsApp → English.
 - **Theo tiếng người gửi:** khách nói tiếng gì thì tự trả lời bằng tiếng đó.
+- **🔎 Kiểm tra bản dịch:** dịch xong, AI đọc lại và báo ✅ Đúng ý / ⚠️ Dịch lệch ý / ⚠️ Lạc đề / 💬 Chưa trả lời câu khách hỏi – không làm chậm việc gõ, gửi.
 - **✏️ Tự sửa chính tả theo ngữ cảnh:** sửa sai chữ, thiếu dấu, gõ nhầm Telex dựa trên đoạn hội thoại. Có lớp kiểm tra chống sửa sai ý: không đổi số, giá, tên; không viết lại câu.
 - **✍️ Viết hay:** 3 phiên bản (tự nhiên · chuyên nghiệp, thuyết phục · ngắn gọn, thân thiện).
 - **✨ Soạn:** gõ ý ngắn, không dấu cũng được, AI viết thành tin hoàn chỉnh.
@@ -130,12 +133,13 @@ Type in Vietnamese, press Enter, and the app translates and sends. Incoming mess
 Created and developed by **Quin**.
 
 ## What's new
-**Version 0.9.45 – 23 Nov 2026:** direct Outlook / Gmail connection (whole-email translation, per-sender threads, reply drafts saved – never auto-sent), sign in with your ChatGPT plan instead of an API key, monthly AI cost report, auto-pause in banking apps, multi-photo translation, smoother typing and faster Gemini translation.
+**Version 0.9.58 – 30 Nov 2026:** Chinese messages now show pinyin under the translation; a translation check tells you if your message kept its meaning or missed the customer's question; more natural, context-aware chat translation; faster translation with automatic switching when your ChatGPT plan or AI model becomes unavailable.
 
 ## Features
 - **Extras panel**: emoji, custom emoji from your photos, clipboard history, text shortcuts (/stk…), situation-based message templates, photo translation, read-aloud, voice typing, adjustable key height, split layout on foldables, light/dark theme.
 - **Floating translation panel** in chat and email apps. It appears automatically, shows the **sender's name** for each message and follows as you scroll. Screens you have already read show their translations instantly.
 - **Screenshot reading** for apps that hide their text, such as WeChat and Outlook mail bodies.
+- **Pinyin** under Chinese messages, and a **translation check** (on-meaning / off-meaning / unanswered question) after each translation.
 - **Smart replies:** 3 suggested replies in the sender's language, plus situation detection (discount request, complaint, delay…) with advice.
 - **Translate-and-send keyboard** that remembers the target language per app, or follows the sender's language.
 - **Context-aware spell fix** with safeguards so the meaning never changes: numbers, prices and names stay as typed.
