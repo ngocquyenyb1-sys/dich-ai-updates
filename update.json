@@ -1,12 +1,12 @@
 {
-  "versionCode": 98,
-  "versionName": "0.9.59",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.59.apk",
+  "versionCode": 99,
+  "versionName": "0.9.60",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.60.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.59.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.60.apk"
   ],
-  "sha256": "503d4fb4fe5d131ad5695f9c018d460f62a325cd42698ced57f2dd3c8ecd884a",
-  "notes": "Dịch nhanh bằng Gemini đời cũ (2.5 Flash) không còn bị chậm sau khi Google chuyển sang 3.5 Flash-Lite",
+  "sha256": "ecc3ba706af13438a021144731e2e52dbdb219f5dd70c2de35ff005837c5d7d4",
+  "notes": "Dùng AI miễn phí không cần thẻ: Groq và OpenRouter (model Llama của Meta) – bấm nút lấy key, dán vào là app tự cài",
   "rollout": 100,
   "minVersionCode": 0
 }
