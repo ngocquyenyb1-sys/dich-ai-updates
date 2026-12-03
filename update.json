@@ -1,12 +1,12 @@
 {
-  "versionCode": 99,
-  "versionName": "0.9.60",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.60.apk",
+  "versionCode": 100,
+  "versionName": "0.9.61",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.61.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.60.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.61.apk"
   ],
-  "sha256": "ecc3ba706af13438a021144731e2e52dbdb219f5dd70c2de35ff005837c5d7d4",
-  "notes": "Dùng AI miễn phí không cần thẻ: Groq và OpenRouter (model Llama của Meta) – bấm nút lấy key, dán vào là app tự cài",
+  "sha256": "d4655a948befdc2e598067ba1c551f6ba582a6c474e3b50d2b14c7cfcc6f17c2",
+  "notes": "Gõ mượt như iPhone: phím không khựng khi gõ nhanh, rung nhẹ kiểu iPhone mặc định",
   "rollout": 100,
   "minVersionCode": 0
 }
