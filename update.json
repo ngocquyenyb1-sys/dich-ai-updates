@@ -1,12 +1,12 @@
 {
-  "versionCode": 104,
-  "versionName": "0.9.65",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.65.apk",
+  "versionCode": 105,
+  "versionName": "0.9.66",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.66.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.65.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.66.apk"
   ],
-  "sha256": "74b05de8d6b869aa9c03a7472a67d911b1fbfa568d7063be0e9b7300a120b563",
-  "notes": "Phím có hành trình mượt như iPhone/Gboard",
+  "sha256": "3a01ebd5a2aba3f39609ab72dd2122e701e222c55d856186e70ded5ef6a11a17",
+  "notes": "AI miễn phí tự chọn model, thêm nút Tự chọn model",
   "rollout": 100,
   "minVersionCode": 0
 }
