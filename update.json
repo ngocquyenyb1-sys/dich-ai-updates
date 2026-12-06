@@ -1,12 +1,12 @@
 {
-  "versionCode": 102,
-  "versionName": "0.9.63",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.63.apk",
+  "versionCode": 103,
+  "versionName": "0.9.64",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.64.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.63.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.64.apk"
   ],
-  "sha256": "d65568222752948f8863e2c1b1ed09cc2ba9a1f11583a5e26cbcdb9cd3247fdc",
-  "notes": "Sửa ô chọn AI dự phòng bị trống, bấm không thấy gì",
+  "sha256": "46e7ccedd6b5b6e72093dd351cb471f11de0c72d871b6f58398b5955758af4e1",
+  "notes": "AI dự phòng: hiện chỗ dán khoá / lấy khoá miễn phí, báo trạng thái",
   "rollout": 100,
   "minVersionCode": 0
 }
