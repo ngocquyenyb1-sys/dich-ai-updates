@@ -1,12 +1,12 @@
 {
-  "versionCode": 101,
-  "versionName": "0.9.62",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.62.apk",
+  "versionCode": 102,
+  "versionName": "0.9.63",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.63.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.62.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.63.apk"
   ],
-  "sha256": "dfc08180db9a30dc7356be6d6a8f13710733cb66f672dfe1cc18fef0cf69d2d6",
-  "notes": "Telex: gõ w 2 lần sau phụ âm trả lại chữ w (tww → tw)",
+  "sha256": "d65568222752948f8863e2c1b1ed09cc2ba9a1f11583a5e26cbcdb9cd3247fdc",
+  "notes": "Sửa ô chọn AI dự phòng bị trống, bấm không thấy gì",
   "rollout": 100,
   "minVersionCode": 0
 }
