@@ -1,12 +1,12 @@
 {
-  "versionCode": 108,
-  "versionName": "0.9.69",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.69.apk",
+  "versionCode": 109,
+  "versionName": "0.9.70",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.70.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.69.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.70.apk"
   ],
-  "sha256": "9a0c7c74ef3856ba012b4e0aa46dde219c876d14e7f9246e5fed88735534e276",
-  "notes": "🛟 AI miễn phí báo Lỗi 429 (model quá tải/hết lượt) → app tự thử model miễn phí khác và báo lỗi dễ hiểu.",
+  "sha256": "a28c91968c439976b834c46b535b5d59cee378c30ae7ed449e98d462b71b7550",
+  "notes": "⚡ ChatGPT dịch nhanh hơn (mức nghĩ none cho GPT‑5.1+/GPT‑6); 🛡️ không chọn model OpenAI sắp ngừng (gpt-5-mini/nano tắt 11/12) → dùng gpt-6-luna.",
   "rollout": 100,
   "minVersionCode": 0
 }
