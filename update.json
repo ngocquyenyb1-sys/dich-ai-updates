@@ -1,12 +1,12 @@
 {
-  "versionCode": 107,
-  "versionName": "0.9.68",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.68.apk",
+  "versionCode": 108,
+  "versionName": "0.9.69",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.69.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.68.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.69.apk"
   ],
-  "sha256": "a116225e33147da52fea5e58c04d0132e8ca05600738c363247434b798b974d7",
-  "notes": "🌏 Bàn phím gõ theo từng nước: 中文 简体/繁體 (拼音), 日本語 (ローマ字 → 漢字), 한국어 (두벌식), ไทย, Русский, FR/DE/ES có thanh chọn dấu. Bật ở bảng → › ⌨️ Kiểu gõ. Sửa chữ đầu câu tiếng Trung ra chữ Latin hoa.",
+  "sha256": "9a0c7c74ef3856ba012b4e0aa46dde219c876d14e7f9246e5fed88735534e276",
+  "notes": "🛟 AI miễn phí báo Lỗi 429 (model quá tải/hết lượt) → app tự thử model miễn phí khác và báo lỗi dễ hiểu.",
   "rollout": 100,
   "minVersionCode": 0
 }
