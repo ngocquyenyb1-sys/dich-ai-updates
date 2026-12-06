@@ -1,12 +1,12 @@
 {
-  "versionCode": 105,
-  "versionName": "0.9.66",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.66.apk",
+  "versionCode": 106,
+  "versionName": "0.9.67",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.67.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.66.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.67.apk"
   ],
-  "sha256": "3a01ebd5a2aba3f39609ab72dd2122e701e222c55d856186e70ded5ef6a11a17",
-  "notes": "AI miễn phí tự chọn model, thêm nút Tự chọn model",
+  "sha256": "0f9c38d4da1c10ad24cee4546fc15bd6fa64218757f382f9af2eefff7ea93f91",
+  "notes": "🇨🇳 Gõ tiếng Trung (Pinyin): phím đổi ngôn ngữ VN → EN → 中; gõ nihao → 你好, gõ tắt nh → 你好; thanh chữ Hán vuốt ngang, phím cách chọn chữ đầu, dấu câu ，。",
   "rollout": 100,
   "minVersionCode": 0
 }
