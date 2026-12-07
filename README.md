@@ -12,13 +12,13 @@ Gõ tiếng Việt → bấm Enter → app dịch rồi gửi. Tin khách gửi 
 
 ## Có gì mới
 
-**Bản 0.9.58 – 30/11/2026** (các thay đổi trong 3 tuần gần đây)
-- 🀄 Tin tiếng Trung hiện thêm **chữ Hán + pinyin** ngay dưới bản dịch (cả câu gợi ý trả lời) – vừa đọc vừa học, không tốn tiền AI. Có nút ẩn/hiện.
-- 🔎 **Kiểm tra bản dịch:** dịch xong, app báo ✅ Đúng ý / ⚠️ Dịch lệch ý / ⚠️ Lạc đề / 💬 Chưa trả lời câu khách hỏi. Nút ↶Gốc ⇄ ↷Bản dịch để đổi qua lại không cần dịch lại.
-- 💬 Dịch tin chat **tự nhiên như người bản xứ nhắn tin**, hiểu cả cuộc chat đang mở nên trả lời đúng câu khách hỏi; bảng dịch hiện cả tin của bạn lẫn tin khách theo đúng thứ tự.
-- ⚡ Dịch **nhanh và đều hơn**, tin mới nhất được dịch trước. Gói ChatGPT hết lượt → tự chuyển sang key AI đã dán, hết đợt tự quay lại; AI đang dùng bị hãng ngừng → tự dùng tạm AI khác, không bị lỗi.
-- 🔍 Bấm Enter ở ô tìm kiếm Chrome / Google → vào web ngay, không bị tự dịch.
-- 📧 Kết nối thẳng hộp thư **Outlook / Gmail** (dịch cả thư, gợi ý trả lời, lưu nháp – không tự gửi); **đăng nhập bằng tài khoản ChatGPT**; khung dịch **tự tạm tắt** khi mở app ngân hàng / ví.
+**Bản 0.9.70 – 07/12/2026** (các thay đổi trong 3 tuần gần đây)
+- 🌏 **Gõ được tiếng nhiều nước ngay trên bàn phím:** 中文 giản thể / phồn thể (gõ pinyin ra chữ Hán), 日本語, 한국어, ไทย, Русский, và chữ có dấu tiếng Pháp / Đức / Tây Ban Nha. Bật ở bảng → › ⌨️ Kiểu gõ, phím đổi tiếng chuyển vòng VN → EN → 中…
+- 🆓 **Dùng AI miễn phí, không cần thẻ:** nút lấy key **⚡ Groq** và **🦙 OpenRouter** (Llama của Meta) – dán key vào là app tự cài đặt và tự chọn bản AI phù hợp; bản miễn phí đang quá tải thì app tự đổi sang bản khác và báo lỗi dễ hiểu.
+- ⌨️ **Gõ mượt như iPhone:** phím lún xuống / bật lên êm, không khựng khi gõ nhanh, rung nhẹ gọn; gõ "ww" sau phụ âm trả lại chữ w (tww → tw).
+- ⚡ **ChatGPT dịch nhanh hơn**, và app tự tránh các bản AI sắp bị hãng ngừng (ChatGPT, Gemini, Claude) nên dịch không bị gián đoạn.
+- 🛟 **AI dự phòng dễ cài hơn:** có chỗ dán key riêng và dòng báo "✅ sẵn sàng"; sửa ô chọn bị trống trên máy Samsung.
+- 🀄 Tin tiếng Trung hiện **chữ Hán + pinyin** dưới bản dịch; 🔎 **kiểm tra bản dịch** báo ✅ Đúng ý / ⚠️ Dịch lệch ý / 💬 Chưa trả lời câu khách hỏi.
 
 ## Vì sao làm app này
 
@@ -44,6 +44,7 @@ Người làm xuất khẩu, bán hàng, tìm nhà cung cấp phải chat cả n
 - **✏️ Tự sửa chính tả theo ngữ cảnh:** sửa sai chữ, thiếu dấu, gõ nhầm Telex dựa trên đoạn hội thoại. Có lớp kiểm tra chống sửa sai ý: không đổi số, giá, tên; không viết lại câu.
 - **✍️ Viết hay:** 3 phiên bản (tự nhiên · chuyên nghiệp, thuyết phục · ngắn gọn, thân thiện).
 - **✨ Soạn:** gõ ý ngắn, không dấu cũng được, AI viết thành tin hoàn chỉnh.
+- **🌏 Gõ tiếng nước ngoài:** 中文 (pinyin → chữ Hán, giản/phồn thể), 日本語, 한국어, ไทย, Русский, chữ có dấu Pháp/Đức/Tây Ban Nha – gõ đúng kiểu người bản xứ quen dùng, chạy trên máy, không cần mạng.
 - **Telex gõ tự do:** gõ dấu trước hay sau đều ra chữ có nghĩa (`nuarw` → `nửa`).
 - **Gợi ý từ tiếp theo**, tự viết hoa tên người và tên nước, **học cách viết của bạn**.
 - **🔑 Mã OTP** từ tin nhắn và email hiện ngay trên bàn phím, chạm để điền.
@@ -72,7 +73,7 @@ AI nhận ra hẹn giao hàng, gửi báo giá, họp… trong tin nhắn và t�
 
 ## Chọn AI
 
-Dùng key API của chính bạn: **ChatGPT (OpenAI), Gemini (Google), Claude (Anthropic)** hoặc AI chuẩn OpenAI (DeepSeek, Qwen, Grok, OpenRouter…). Có gói ChatGPT Go/Plus/Pro thì **đăng nhập bằng ChatGPT**, không cần key. App có **báo cáo chi phí AI theo tháng**. Doanh nghiệp có thể dùng **máy chủ riêng**, khi đó key không nằm trên điện thoại nhân viên.
+Dùng key API của chính bạn: **ChatGPT (OpenAI), Gemini (Google), Claude (Anthropic)** hoặc AI chuẩn OpenAI (DeepSeek, Qwen, Grok, OpenRouter…). Chưa có key? Dùng **🆓 AI miễn phí** (Groq, OpenRouter – không cần thẻ): bấm nút trong app, đăng nhập bằng Google, dán key là xong. Có gói ChatGPT Go/Plus/Pro thì **đăng nhập bằng ChatGPT**, không cần key. App có **báo cáo chi phí AI theo tháng**. Doanh nghiệp có thể dùng **máy chủ riêng**, khi đó key không nằm trên điện thoại nhân viên.
 
 > Key chỉ lưu trên điện thoại của bạn, không nằm trong APK hay repo này. Chi phí AI tính theo lượt dùng của hãng bạn chọn.
 
@@ -133,7 +134,8 @@ Type in Vietnamese, press Enter, and the app translates and sends. Incoming mess
 Created and developed by **Quin**.
 
 ## What's new
-**Version 0.9.58 – 30 Nov 2026:** Chinese messages now show pinyin under the translation; a translation check tells you if your message kept its meaning or missed the customer's question; more natural, context-aware chat translation; faster translation with automatic switching when your ChatGPT plan or AI model becomes unavailable.
+**Version 0.9.70 – 7 Dec 2026:** type in Chinese (pinyin, simplified/traditional), Japanese, Korean, Thai, Russian and French/German/Spanish accents right on the keyboard; free AI options (Groq, OpenRouter) with no credit card needed.
+Also: smoother, iPhone-like key feel, faster ChatGPT translation, and automatic avoidance of AI models that providers are retiring.
 
 ## Features
 - **Extras panel**: emoji, custom emoji from your photos, clipboard history, text shortcuts (/stk…), situation-based message templates, photo translation, read-aloud, voice typing, adjustable key height, split layout on foldables, light/dark theme.
@@ -141,6 +143,7 @@ Created and developed by **Quin**.
 - **Screenshot reading** for apps that hide their text, such as WeChat and Outlook mail bodies.
 - **Pinyin** under Chinese messages, and a **translation check** (on-meaning / off-meaning / unanswered question) after each translation.
 - **Smart replies:** 3 suggested replies in the sender's language, plus situation detection (discount request, complaint, delay…) with advice.
+- **Multilingual typing**: Chinese pinyin (simplified/traditional), Japanese romaji, Korean, Thai, Russian, and accent bar for French/German/Spanish – all on-device.
 - **Translate-and-send keyboard** that remembers the target language per app, or follows the sender's language.
 - **Context-aware spell fix** with safeguards so the meaning never changes: numbers, prices and names stay as typed.
 - **Rewrite** in 3 styles, and **Compose** a full message from a short note.
@@ -150,7 +153,7 @@ Created and developed by **Quin**.
 - Fast-model routing, a 7-day translation cache, automatic fallback AI, online updates verified by sha256, and a Vietnamese / English UI.
 
 ## AI providers
-Bring your own API key: OpenAI, Google Gemini, Anthropic Claude, or any OpenAI-compatible API. Companies can run a private backend so keys never sit on staff phones.
+Bring your own API key: OpenAI, Google Gemini, Anthropic Claude, or any OpenAI-compatible API. Free options (Groq, OpenRouter) need no credit card. Companies can run a private backend so keys never sit on staff phones.
 
 ## Install
 Download the latest APK: [Keyboard AI APK](https://github.com/ngocquyenyb1-sys/dich-ai-updates/raw/main/DichAI-0.9.70.apk). On Android 13 and later, allow "restricted settings" for the app. Then tap 👉 "Next step" in the app – it opens each required settings screen in turn to enable the keyboard, notification access and accessibility. The app updates itself afterwards.
