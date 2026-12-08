@@ -1,12 +1,12 @@
 {
-  "versionCode": 110,
-  "versionName": "0.9.71",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.71.apk",
+  "versionCode": 111,
+  "versionName": "0.9.72",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.72.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.71.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.72.apk"
   ],
-  "sha256": "6322dd1f9dd05e4e26a315ff55a8b09807a75b9326e660b5af4d81f96a99dd27",
-  "notes": "🛟 AI chính và AI dự phòng cùng lỗi → báo rõ từng bên bị gì; gói ChatGPT hết credit được nhận là hết lượt, đi thẳng AI dự phòng.",
+  "sha256": "81e8c027fb737106a23558dd04ec660cc0f1dc2a9acf67186b324f8f7c9b0131",
+  "notes": "🛠 Sửa lỗi báo nhầm \"hết lượt/quá tải\" khi AI Gemini báo model không tồn tại; giải thích rõ quyền Trợ năng / đọc thông báo trước khi mở Cài đặt.",
   "rollout": 100,
   "minVersionCode": 0
 }
