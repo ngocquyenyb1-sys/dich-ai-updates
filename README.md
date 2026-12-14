@@ -12,6 +12,9 @@ Gõ tiếng Việt → bấm Enter → app dịch rồi gửi. Tin khách gửi 
 
 ## Có gì mới
 
+**Bản 0.9.73 – 15/12/2026**
+- ⚡ Sửa lỗi dịch chậm dần: khi AI báo quá tải/hết lượt (429, 503), app không còn tắt nhầm chế độ dịch nhanh cho cả phiên.
+
 **Bản 0.9.72 – 09/12/2026** (các thay đổi trong 3 tuần gần đây)
 - 🌏 **Gõ được tiếng nhiều nước ngay trên bàn phím:** 中文 giản thể / phồn thể (gõ pinyin ra chữ Hán), 日本語, 한국어, ไทย, Русский, và chữ có dấu tiếng Pháp / Đức / Tây Ban Nha. Bật ở bảng → › ⌨️ Kiểu gõ, phím đổi tiếng chuyển vòng VN → EN → 中…
 - 🆓 **Dùng AI miễn phí, không cần thẻ:** nút lấy key **⚡ Groq** và **🦙 OpenRouter** (Llama của Meta) – dán key vào là app tự cài đặt và tự chọn bản AI phù hợp; bản miễn phí đang quá tải thì app tự đổi sang bản khác.
