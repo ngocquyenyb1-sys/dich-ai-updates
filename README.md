@@ -12,13 +12,13 @@ Gõ tiếng Việt → bấm Enter → app dịch rồi gửi. Tin khách gửi 
 
 ## Có gì mới
 
-**Bản 0.9.70 – 07/12/2026** (các thay đổi trong 3 tuần gần đây)
+**Bản 0.9.72 – 09/12/2026** (các thay đổi trong 3 tuần gần đây)
 - 🌏 **Gõ được tiếng nhiều nước ngay trên bàn phím:** 中文 giản thể / phồn thể (gõ pinyin ra chữ Hán), 日本語, 한국어, ไทย, Русский, và chữ có dấu tiếng Pháp / Đức / Tây Ban Nha. Bật ở bảng → › ⌨️ Kiểu gõ, phím đổi tiếng chuyển vòng VN → EN → 中…
-- 🆓 **Dùng AI miễn phí, không cần thẻ:** nút lấy key **⚡ Groq** và **🦙 OpenRouter** (Llama của Meta) – dán key vào là app tự cài đặt và tự chọn bản AI phù hợp; bản miễn phí đang quá tải thì app tự đổi sang bản khác và báo lỗi dễ hiểu.
-- ⌨️ **Gõ mượt như iPhone:** phím lún xuống / bật lên êm, không khựng khi gõ nhanh, rung nhẹ gọn; gõ "ww" sau phụ âm trả lại chữ w (tww → tw).
-- ⚡ **ChatGPT dịch nhanh hơn**, và app tự tránh các bản AI sắp bị hãng ngừng (ChatGPT, Gemini, Claude) nên dịch không bị gián đoạn.
+- 🆓 **Dùng AI miễn phí, không cần thẻ:** nút lấy key **⚡ Groq** và **🦙 OpenRouter** (Llama của Meta) – dán key vào là app tự cài đặt và tự chọn bản AI phù hợp; bản miễn phí đang quá tải thì app tự đổi sang bản khác.
+- 🛟 **Báo lỗi rõ ràng hơn:** khi cả AI chính và AI dự phòng cùng trục trặc, bàn phím nói rõ từng bên bị gì (hết lượt, quá tải…), không còn báo nhầm "hết lượt"; gói ChatGPT hết lượt thì app chuyển thẳng sang AI dự phòng.
+- 🔐 **Giải thích quyền trước khi bật:** khi cài, app nói rõ quyền Trợ năng / Đọc thông báo dùng để làm gì rồi mới mở Cài đặt.
+- ⌨️ **Gõ mượt như iPhone:** phím lún xuống / bật lên êm, không khựng khi gõ nhanh; **ChatGPT dịch nhanh hơn** và app tự tránh các bản AI sắp bị hãng ngừng.
 - 🛟 **AI dự phòng dễ cài hơn:** có chỗ dán key riêng và dòng báo "✅ sẵn sàng"; sửa ô chọn bị trống trên máy Samsung.
-- 🀄 Tin tiếng Trung hiện **chữ Hán + pinyin** dưới bản dịch; 🔎 **kiểm tra bản dịch** báo ✅ Đúng ý / ⚠️ Dịch lệch ý / 💬 Chưa trả lời câu khách hỏi.
 
 ## Vì sao làm app này
 
@@ -134,8 +134,8 @@ Type in Vietnamese, press Enter, and the app translates and sends. Incoming mess
 Created and developed by **Quin**.
 
 ## What's new
-**Version 0.9.70 – 7 Dec 2026:** type in Chinese (pinyin, simplified/traditional), Japanese, Korean, Thai, Russian and French/German/Spanish accents right on the keyboard; free AI options (Groq, OpenRouter) with no credit card needed.
-Also: smoother, iPhone-like key feel, faster ChatGPT translation, and automatic avoidance of AI models that providers are retiring.
+**Version 0.9.72 – 9 Dec 2026:** clearer error messages – when both your main and backup AI fail, the keyboard tells you exactly what went wrong with each; the app now explains what each permission is for before opening Settings.
+Recent weeks: type in Chinese (pinyin, simplified/traditional), Japanese, Korean, Thai, Russian and French/German/Spanish accents right on the keyboard; free AI options (Groq, OpenRouter) with no credit card needed; smoother, iPhone-like key feel and faster ChatGPT translation.
 
 ## Features
 - **Extras panel**: emoji, custom emoji from your photos, clipboard history, text shortcuts (/stk…), situation-based message templates, photo translation, read-aloud, voice typing, adjustable key height, split layout on foldables, light/dark theme.
