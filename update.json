@@ -1,12 +1,12 @@
 {
-  "versionCode": 113,
-  "versionName": "0.9.74",
-  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.74.apk",
+  "versionCode": 114,
+  "versionName": "0.9.75",
+  "apkUrl": "https://raw.githubusercontent.com/ngocquyenyb1-sys/dich-ai-updates/main/DichAI-0.9.75.apk",
   "apkMirrors": [
-    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.74.apk"
+    "https://cdn.jsdelivr.net/gh/ngocquyenyb1-sys/dich-ai-updates@main/DichAI-0.9.75.apk"
   ],
-  "sha256": "a14f3430551a85e9adfb0cf9c00262765f93f2c7f20ce2113dba36ca16e00f8b",
-  "notes": "Gõ nhanh không còn sai chữ: dấu cách không bị đảo khi gõ 2 ngón, không mất dấu Telex, phím nhạy hơn khi gõ liền tay",
+  "sha256": "51edd74051e609787c114fc5febfbef47b3d620090661c2a7253b191c5f8b20d",
+  "notes": "Sửa lỗi: gõ nhanh rồi bấm Gửi ngay không còn hiện lại chữ vừa gửi",
   "rollout": 100,
   "minVersionCode": 0
 }
